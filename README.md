@@ -7,4 +7,4 @@ On Facebook: /@poosala.raju.3 </br>
 On Instagram: /@prajuchary05 </br>
 On Threads: /@prajuchary05
 
-Support Developer: buymeacoffee.com/poosalaraju
+Support Developer: [buymeacoffee.com/poosalaraju](https://buymeacoffee.com/poosalaraju)
